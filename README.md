@@ -7,7 +7,7 @@ I'm an apprentice Health Physics Monitor in the UK nuclear sector, and I study m
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [Music Hub](https://github.com/rufusbluff/music-hub) | A touchscreen radio, Spotify player and alarm clock, built for someone else to use every day | Raspberry Pi 5, Python (Kivy) |
-| [Pico Arcade](https://github.com/rufusbluff/pico-arcade) | A handheld console with eight games, programmed with an AI coding assistant | Raspberry Pi Pico 2, MicroPython |
+| [Pico Arcade](https://github.com/rufusbluff/pico-arcade) | A handheld console with eight games I wrote myself | Raspberry Pi Pico 2, MicroPython |
 | [Laser tracking turret](https://github.com/rufusbluff/laser-turret) | A pan-tilt turret that uses an AI vision module to track a ball and aim a low-power laser at it (in build) | Raspberry Pi Pico 2 W, Grove Vision AI V2, servos |
 
 ## What I'm interested in
